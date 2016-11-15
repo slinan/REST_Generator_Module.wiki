@@ -11,7 +11,7 @@
 			"dataType":"entity",
 			"name":{
 				"dataType":"text",
-				"lenght":240, //Optional, DEFAULT = 250
+				"length":240, //Optional, DEFAULT = 250
 				"null":true,  //Optional, DEFAULT = FALSE
 				"blank":true  //Optional, DEFAULT = FALSE
 			}
@@ -20,7 +20,7 @@
 			"dataType":"entity",
 			"brand":{
 				"dataType":"text",
-				"lenght":240,
+				"length":240,
 				"null":true,
 				"blank":true
 			}
