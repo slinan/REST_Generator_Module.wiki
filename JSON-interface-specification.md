@@ -8,7 +8,7 @@
 	"version": "0.1",
 	"data": {
 		"person":{
-			"dataType":"entity",
+			"dataType":"entity", //dataType options are: 'entity','text','date', 'dateTime', 'email', 'float'.
 			"name":{
 				"dataType":"text",
 				"length":240, //Optional, DEFAULT = 250
